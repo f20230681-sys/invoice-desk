@@ -1,0 +1,8 @@
+streamlit==1.69.0
+pandas
+pdfplumber==0.11.11
+pypdfium2
+pytesseract
+pillow
+reportlab
+requests

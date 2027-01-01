@@ -1,0 +1,9 @@
+{
+  "price_tolerance_pct": 2.0,
+  "overcharge_cap": 1000,
+  "rounding_tolerance": 1.0,
+  "manager_approval_above": 500000,
+  "max_invoice_age_days": 180,
+  "min_ocr_confidence": 70,
+  "auto_approve_inferred_po": true
+}

@@ -1,0 +1,10 @@
+po_number,vendor_id,line_no,description,qty,unit_price,gst_rate,received_qty
+PO-2026-1001,V001,1,A4 copier paper 75 GSM ream,100,260,18,100
+PO-2026-1001,V001,2,Whiteboard marker box of 10,40,180,18,40
+PO-2026-1002,V002,1,Steel mounting bracket 40mm,200,850,18,200
+PO-2026-1003,V003,1,Annual antivirus licence per seat,150,900,18,150
+PO-2026-1004,V004,1,Corrugated carton 5 ply,1000,40,18,1000
+PO-2026-1004,V004,2,BOPP packing tape roll,500,60,18,500
+PO-2026-1005,V005,1,Housekeeping services December 2026,1,85000,18,1
+PO-2026-1006,V001,1,Ergonomic office chair,25,6200,18,20
+PO-2026-1007,V006,1,LED tube light 20W,300,210,18,300

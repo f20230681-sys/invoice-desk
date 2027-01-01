@@ -1,0 +1,7 @@
+vendor_id,name,gstin,bank_account,status
+V001,Kaveri Office Supplies Pvt Ltd,36AABCK1234L1Z5,50100234567811,approved
+V002,Deccan Steel Fabricators,36AACFD5678M1Z2,91802004567123,approved
+V003,Nimbus IT Services LLP,27AAEFN4321K1Z9,00260200011223,approved
+V004,Malabar Packaging Co,32AAGCM8765P1Z4,10450100098765,approved
+V005,Sahyadri Facility Services,27AAHCS2468Q1Z7,39120500001234,approved
+V006,Orion Traders,29AAJCO1357R1Z1,60210100054321,blocked
